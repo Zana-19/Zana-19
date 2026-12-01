@@ -1,39 +1,32 @@
-\<div align="center">
+&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:171326,40:503080,75:8257B5,100\:C8FF58&height=220&section=header&text=MAKHOSAZANA&fontSize=52&fontColor=FFFFFF&fontAlignY=45&desc=SECURITY%20%7C%20NETWORK%20ENGINEERING%20%7C%20TECHNOLOGY&descSize=13&descColor=C8FF58&descAlignY=65](https://capsule-render.vercel.app/api?type=venom\&color=0:171326,40:503080,75:8257B5,100\:C8FF58\&height=220\&section=header\&text=MAKHOSAZANA\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=45\&desc=SECURITY%20%7C%20NETWORK%20ENGINEERING%20%7C%20TECHNOLOGY\&descSize=13\&descColor=C8FF58\&descAlignY=65)" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:171326,40:503080,75:8257B5,100\:C8FF58&height=220&section=header&text=MAKHOSAZANA&fontSize=52&fontColor=FFFFFF&fontAlignY=45&desc=SECURITY%20%7C%20NETWORK%20ENGINEERING%20%7C%20TECHNOLOGY&descSize=13&descColor=C8FF58&descAlignY=65](https://capsule-render.vercel.app/api?type=venom\&color=0:171326,40:503080,75:8257B5,100\:C8FF58\&height=220\&section=header\&text=MAKHOSAZANA\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=45\&desc=SECURITY%20%7C%20NETWORK%20ENGINEERING%20%7C%20TECHNOLOGY\&descSize=13\&descColor=C8FF58\&descAlignY=65)" width="100%" />
 
-# Hello, I'm Zana.
+# Hello, I'm Makhosazana.
 
 ### INFORMATION TECHNOLOGY · SECURITY & NETWORK ENGINEERING
 
 *Exploring the intersection of technology, security and real-world problem solving.*
 
-\<br/>
-
-\
-
+[Portfolio](https://zana-19.github.io/) · [LinkedIn](https://www.linkedin.com/in/makhosazana-mthembu-882abb321/) · [Email](mailto\:makhosazanamthembu20@gmail.com)
 
 \</div>
 
 ---
 
-\<div align="center">
-
-## A LITTLE ABOUT ME
-
-\</div>
+## ABOUT ME
 
 I'm **Makhosazana Mthembu**, an Information Technology student specialising in Security and Network Engineering at Eduvos.
 
-My interest in technology goes beyond writing code. I'm curious about how systems operate, how information is protected and how technology can be used to address challenges in everyday life.
+My interest in technology goes beyond writing code. I'm curious about how systems operate, how information is protected and how technology can address challenges in everyday life.
 
-I'm particularly interested in:
+My areas of interest include:
 
-- Cybersecurity and information security.
-- Digital forensics and evidence integrity.
-- Network infrastructure and network security.
-- Secure application development.
-- Technology that improves access to essential services.
+- Cybersecurity and information security
+- Digital forensics and evidence integrity
+- Network infrastructure and network security
+- Secure application development
+- Technology, privacy and real-world problem solving
 
 I use GitHub to showcase my projects, document my learning and develop my technical abilities through practical experience.
 
@@ -45,37 +38,31 @@ I use GitHub to showcase my projects, document my learning and develop my techni
 
 ---
 
-\<div align="center">
-
 ## GITHUB AT A GLANCE
 
-*An evolving record of my development journey.*
+\<div align="center">
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=zana-19&show_icons=true&hide_border=true&bg_color=171326&title_color=C8FF58&icon_color=B99BFF&text_color=EAE5F2&rank_icon=github](https://github-readme-stats.vercel.app/api?username=zana-19\&show_icons=true\&hide_border=true\&bg_color=171326\&title_color=C8FF58\&icon_color=B99BFF\&text_color=EAE5F2\&rank_icon=github)" />
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=zana-19&show_icons=true&hide_border=true&bg_color=171326&title_color=C8FF58&icon_color=B99BFF&text_color=EAE5F2&rank_icon=github](https://github-readme-stats.vercel.app/api?username=zana-19\&show_icons=true\&hide_border=true\&bg_color=171326\&title_color=C8FF58\&icon_color=B99BFF\&text_color=EAE5F2\&rank_icon=github)" />
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zana-19&layout=compact&hide_border=true&bg_color=171326&title_color=C8FF58&text_color=EAE5F2](https://github-readme-stats.vercel.app/api/top-langs/?username=zana-19\&layout=compact\&hide_border=true\&bg_color=171326\&title_color=C8FF58\&text_color=EAE5F2)" />
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zana-19&layout=compact&hide_border=true&bg_color=171326&title_color=C8FF58&text_color=EAE5F2](https://github-readme-stats.vercel.app/api/top-langs/?username=zana-19\&layout=compact\&hide_border=true\&bg_color=171326\&title_color=C8FF58\&text_color=EAE5F2)" />
 
 \</div>
 
 ---
 
-\<div align="center">
+## TECHNICAL SKILLS
 
-## THE TECHNICAL SIDE
+*Technologies and tools explored through academic work and personal projects.*
 
-*Tools and technologies I've explored through academic work and personal projects.*
-
-\</div>
-
-### Programming & Web Development
+**Programming & Web Development**
 
 \<p> \<img src="[https://skillicons.dev/icons?i=python,html,css,js&theme=dark](https://skillicons.dev/icons?i=python,html,css,js\&theme=dark)" /> \</p>
 
-### Cybersecurity & Networking
+**Cybersecurity & Networking**
 
 \<p> \<img src="[https://img.shields.io/badge/Cybersecurity-7656C9?style=flat-square](https://img.shields.io/badge/Cybersecurity-7656C9?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Digital_Forensics-7656C9?style=flat-square](https://img.shields.io/badge/Digital_Forensics-7656C9?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Network_Security-7656C9?style=flat-square](https://img.shields.io/badge/Network_Security-7656C9?style=flat-square)" /> \<img src="[https://img.shields.io/badge/TLS-49C9D9?style=flat-square&labelColor=171326](https://img.shields.io/badge/TLS-49C9D9?style=flat-square\&labelColor=171326)" /> \<img src="[https://img.shields.io/badge/SHA--256-49C9D9?style=flat-square&labelColor=171326](https://img.shields.io/badge/SHA--256-49C9D9?style=flat-square\&labelColor=171326)" /> \</p>
 
-### Tools & Technologies
+**Tools & Technologies**
 
 \<p> \<img src="[https://skillicons.dev/icons?i=github,figma&theme=dark](https://skillicons.dev/icons?i=github,figma\&theme=dark)" /> \<img src="[https://img.shields.io/badge/JSON-171326?style=flat-square&logo=json&logoColor=C8FF58](https://img.shields.io/badge/JSON-171326?style=flat-square\&logo=json\&logoColor=C8FF58)" /> \</p>
 
@@ -83,13 +70,9 @@ I use GitHub to showcase my projects, document my learning and develop my techni
 
 ---
 
-\<div align="center">
-
-## SELECTED WORK
+## SELECTED PROJECTS
 
 *Projects built around problems worth solving.*
-
-\</div>
 
 \<table> \<tr> \<td width="50%" valign="top">
 
@@ -99,9 +82,9 @@ I use GitHub to showcase my projects, document my learning and develop my techni
 
 An academic group project exploring how digital evidence could be acquired and securely transmitted in the context of express kidnapping.
 
-**The project included:**
+**Key contributions and features:**
 
-- A panic PIN mechanism, proposed by me and implemented by the team.
+- Panic PIN mechanism, proposed by me and implemented by the team.
 - Acquisition of images, voice recordings and location information.
 - SHA-256 hashing for evidence integrity verification.
 - TLS-secured communication with a remote server.
@@ -135,33 +118,21 @@ A healthcare technology concept exploring how technology could make it easier fo
 
 \<sub>Concept and prototype currently in development.\</sub>
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
-\<div align="center">
+### Personal Portfolio Website
 
-### ALSO EXPLORE
+A personal website developed to showcase my background, technical interests and projects.
 
-**PERSONAL PORTFOLIO WEBSITE**
+**Technologies:** `HTML` `CSS` `JavaScript`
 
-A website showcasing my background, technical interests and projects.
-
-
-
-\</div>
+[Explore my portfolio](https://zana-19.github.io/)
 
 ---
 
-\<div align="center">
+## CURRENTLY DEVELOPING
 
-## WHAT'S NEXT?
-
-\</div>
-
-I'm committed to developing my technical knowledge and gaining more practical experience.
-
-| CURRENT FOCUS       | DIRECTION                                   |
+| Focus               | Direction                                   |
 | :------------------ | :------------------------------------------ |
 | CompTIA Network+    | Networking knowledge and certification      |
 | Cybersecurity       | Security concepts and practical application |
@@ -171,25 +142,23 @@ I'm committed to developing my technical knowledge and gaining more practical ex
 
 ---
 
-\<div align="center">
+## BEYOND TECHNOLOGY
 
-## BEYOND THE SCREEN
-
-I believe the most meaningful technology starts with understanding people and the problems they face.
+I believe meaningful technology starts with understanding people and the problems they face.
 
 My goal is to keep learning, gain practical industry experience and contribute to solutions that make a difference.
 
-**I'm open to connecting, collaborating and exploring opportunities in technology and cybersecurity.**
+I'm open to connecting, collaborating and exploring opportunities in technology and cybersecurity.
 
-\<br/>
+---
 
-### LET'S CONNECT
+\<div align="center">
+
+## LET'S CONNECT
 
 
 \
 
-
-\<br/>
 
 \<sub>LEARN WITH INTENTION. BUILD WITH PURPOSE.\</sub>
 
