@@ -1,172 +1,213 @@
 <div align="center">
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171326,50:503080,100:9875D5&height=210&section=header&text=MAKHOSAZANA&fontSize=48&fontColor=C8FF58&fontAlignY=38&desc=SECURITY%20%26%20NETWORK%20ENGINEERING&descSize=16&descColor=FFFFFF&descAlignY=60" width="100%" />
 
-# MAKHOSAZANA<span style="color:#B99BFF">.</span>
+# MAKHOSAZANA<span>_</span>
 
-### INFORMATION TECHNOLOGY · SECURITY & NETWORK ENGINEERING
+### INFORMATION TECHNOLOGY STUDENT
 
-**Curious about technology. Focused on security. Driven by possibility.**
+**Cybersecurity · Digital Forensics · Network Engineering**
 
-<br/>
+*Curiosity drives discovery. Security builds trust. Technology creates possibilities.*
 
-`CYBERSECURITY` &nbsp; · &nbsp; `DIGITAL FORENSICS` &nbsp; · &nbsp; `NETWORK SECURITY`
-
-<br/>
-
-[PORTFOLIO](https://zana-19.github.io/) &nbsp; / &nbsp; [LINKEDIN](https://www.linkedin.com/in/makhosazana-mthembu-882abb321/) &nbsp; / &nbsp; [GITHUB](https://github.com/zana-19)
-
-<br/>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-9B70FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zana-19.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-C8FF58?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/makhosazana-mthembu-882abb321/)
 
 </div>
 
 ---
 
-## 01 — A LITTLE ABOUT ME
+<div align="center">
 
-I'm Makhosazana, an Information Technology student specialising in **Security and Network Engineering** at Eduvos.
+### `01` — THE PERSON BEHIND THE CODE
 
-My interest lies in understanding the technology behind the systems we use every day, how those systems can be protected, and how technical solutions can address real-world challenges.
+</div>
 
-I am particularly interested in cybersecurity, digital forensics, network security and the relationship between technology, privacy and people.
+I'm **Makhosazana**, an Information Technology student at Eduvos specialising in Security and Network Engineering.
 
-I use this space to document my learning, showcase projects and develop my technical skills through practical work.
+I'm interested in understanding how digital systems work, how they can be protected, and how technology can be used to solve problems that affect people in the real world.
 
-> I believe good technology should not only work. It should solve a problem, serve a purpose and be built with security in mind.
+My interests sit at the intersection of cybersecurity, digital forensics, network infrastructure and secure technology development.
 
----
+I enjoy learning by building, experimenting and exploring the reasoning behind the technology.
 
-## 02 — AREAS OF INTEREST
-
-| AREA | WHAT INTERESTS ME |
-|:---|:---|
-| **Cybersecurity** | Protecting systems, information and digital environments |
-| **Digital Forensics** | Evidence acquisition, integrity and digital investigations |
-| **Network Security** | Secure communication, infrastructure and network protection |
-| **Secure Development** | Building applications with privacy and security considerations |
-| **Healthcare Technology** | Exploring how technology can improve access to services |
-
----
-
-## 03 — MY TECHNICAL TOOLKIT
-
-**Programming & Web Development**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Security & Technologies**
-
-![TLS](https://img.shields.io/badge/TLS-Secure_Communication-7656C9?style=flat-square)
-![SHA256](https://img.shields.io/badge/SHA--256-Integrity_Verification-7656C9?style=flat-square)
-![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
-
-**Tools**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-*These represent technologies and tools I've worked with through coursework and projects, rather than a claim of professional-level mastery.*
-
----
-
-## 04 — SELECTED WORK
-
-### 01 / DIGITAL FORENSICS EVIDENCE ACQUISITION FRAMEWORK
-
-**Python · Digital Forensics · SHA-256 · TLS · JSON**
-
-An academic group project exploring how technology could support the acquisition and secure transmission of digital evidence in the context of express kidnapping.
-
-The project investigated how a banking authentication process could incorporate an emergency mechanism to trigger evidence acquisition.
-
-**What we built**
-- A panic PIN mechanism, proposed by me and implemented as part of the project.
-- Evidence acquisition involving images, voice recordings and location information.
-- SHA-256 hashing to support evidence integrity verification.
-- TLS-secured communication for transmission to a remote server.
-- JSON for structured data transmission.
-
-**Team recognition**
-
-The project was originated by Lesedi Motswiri, who also served as the group leader. All four team members contributed equally. My contribution included proposing the panic PIN mechanism, which became part of the implemented solution.
-
----
-
-### 02 / CONNECTEDCARE
-
-**Healthcare Technology · Privacy by Design · Patient Consent**
-
-ConnectedCare is a healthcare technology concept exploring how patients could discover independent healthcare practitioners, check availability, manage appointments and maintain greater control over their healthcare information.
-
-The idea came from a personal experience that made me think about the difficulties patients can face when accessing healthcare and the importance of having reliable appointment information.
-
-**What we're exploring**
-- Discovering independent healthcare practitioners.
-- Checking doctor availability and managing appointments.
-- Patient-controlled healthcare records.
-- Explicit consent before healthcare information is accessed.
-- Privacy and data protection considerations, including POPIA.
-
-*ConnectedCare is a concept and prototype in development.*
-
----
-
-### 03 / PERSONAL PORTFOLIO WEBSITE
-
-**HTML · CSS · JavaScript**
-
-A personal website developed to bring together my academic background, technical interests, projects and professional journey.
-
-The project has also been an opportunity to strengthen my understanding of front-end development and GitHub.
-
-[Explore my portfolio →](https://zana-19.github.io/)
-
----
-
-## 05 — CURRENTLY LEARNING
-
-- CompTIA Network+ preparation.
-- Network infrastructure and security.
-- Cybersecurity principles and practices.
-- Practical software development.
-- Building and documenting technical projects.
-
-I believe learning is an ongoing process, and I intend to use this repository to track that progress.
-
----
-
-## 06 — BEYOND THE CODE
-
-I'm interested in more than just writing code. I enjoy exploring how technology interacts with people, businesses and everyday challenges.
-
-Whether it's investigating a security problem, developing an idea or learning a new technology, I'm interested in understanding the *why* behind the work.
-
-I'm open to connecting with people in technology, learning from experienced professionals and exploring internship and early-career opportunities.
+```python
+zana = {
+    "education": "BSc Information Technology",
+    "specialisation": "Security & Network Engineering",
+    "interests": [
+        "Cybersecurity",
+        "Digital Forensics",
+        "Network Security",
+        "Secure Technology"
+    ],
+    "currently": "Preparing for CompTIA Network+",
+    "approach": "Learn | Build | Explore | Improve"
+}
+```
 
 ---
 
 <div align="center">
 
-## LET'S CONNECT.
+### `02` — GITHUB ACTIVITY
 
-**Have a project, opportunity or interesting idea?**
+*An overview of my development journey.*
+
+</div>
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zana-19&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C8FF58&icon_color=B99BFF&text_color=E6E0EF&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zana-19&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C8FF58&text_color=E6E0EF" />
+
+</div>
+
+---
+
+<div align="center">
+
+### `03` — MY TECHNICAL TOOLKIT
+
+*Technologies I've explored through coursework and practical projects.*
+
+</div>
+
+**PROGRAMMING & WEB DEVELOPMENT**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
+</p>
+
+**SECURITY & DATA**
+
+<p>
+<img src="https://img.shields.io/badge/SHA--256-Hashing-7656C9?style=flat-square" />
+<img src="https://img.shields.io/badge/TLS-Secure_Communication-7656C9?style=flat-square" />
+<img src="https://img.shields.io/badge/JSON-Data_Exchange-7656C9?style=flat-square" />
+</p>
+
+**TOOLS & DESIGN**
+
+<p>
+<img src="https://skillicons.dev/icons?i=github,figma&theme=dark" />
+</p>
+
+---
+
+<div align="center">
+
+### `04` — SELECTED PROJECTS
+
+*Ideas, challenges and solutions I've explored.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / DIGITAL FORENSICS
+
+**Evidence Acquisition Framework**
+
+An academic group project exploring a forensic evidence acquisition framework in the context of express kidnapping.
+
+**The implementation included:**
+
+- Panic PIN mechanism, proposed by me.
+- Image, voice and location evidence acquisition.
+- SHA-256 evidence integrity verification.
+- TLS-secured transmission to a remote server.
+- JSON-based data transmission.
+
+**STACK**
+
+`Python` `SHA-256` `TLS` `JSON`
+
+<sub>Project originated by Lesedi Motswiri, the group leader. All four team members contributed equally.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / CONNECTEDCARE
+
+**Healthcare Technology Concept**
+
+A concept exploring how technology could make it easier for patients to find independent doctors and access healthcare services.
+
+**What we're exploring:**
+
+- Doctor discovery and availability.
+- Appointment management.
+- Patient-controlled health records.
+- Consent-based information access.
+- Privacy by design and POPIA considerations.
+
+**FOCUS**
+
+`Healthcare` `Privacy` `POPIA` `Figma`
+
+<sub>Prototype and concept in development.</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### 03 / PERSONAL PORTFOLIO
+
+A personal website showcasing my background, technical interests and projects.
+
+`HTML` `CSS` `JavaScript`
+
+[EXPLORE PORTFOLIO ↗](https://zana-19.github.io/)
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### `05` — CURRENTLY IN PROGRESS
+
+</div>
+
+| FOCUS | DIRECTION |
+|:---|:---|
+| Networking | CompTIA Network+ preparation |
+| Cybersecurity | Security concepts and practical application |
+| Infrastructure | Network technologies and architecture |
+| Development | Strengthening programming and web development |
+| Portfolio | Documenting projects and building practical experience |
+
+---
+
+<div align="center">
+
+### `06` — BEYOND THE TERMINAL
+
+I believe technology is most interesting when it addresses a real human need.
+
+I'm particularly interested in exploring how security, accessibility and thoughtful design can work together to create better technology solutions.
+
+I'm open to connecting with technology professionals, collaborating on interesting projects and exploring internship and early-career opportunities.
 
 <br/>
+
+### FIND ME ELSEWHERE
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-9B70FF?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/makhosazana-mthembu-882abb321/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-C8FF58?style=for-the-badge&logo=googlechrome&logoColor=black)](https://zana-19.github.io/)
+[![Portfolio](https://img.shields.io/badge/Website-Explore-C8FF58?style=for-the-badge&logo=googlechrome&logoColor=black)](https://zana-19.github.io/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4AAA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:makhosazanamthembu20@gmail.com)
 
 <br/>
 
-**Email:** makhosazanamthembu20@gmail.com
+<sub>LEARN WITH INTENTION. BUILD WITH PURPOSE.</sub>
 
-<br/>
-
-<sub>BUILDING WITH PURPOSE. LEARNING WITH INTENTION.</sub>
-
-<sub>© 2026 · MAKHOSAZANA</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9875D5,50:503080,100:171326&height=100&section=footer" width="100%" />
 
 </div>
